@@ -67,7 +67,8 @@ main .wrap{padding-block:26px 80px;display:grid;gap:34px}
 .arte{position:relative}
 .trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;border-radius:10px;scrollbar-width:thin}
 .slide{flex:0 0 100%;scroll-snap-align:start;background:var(--navy);border-radius:10px;overflow:hidden;aspect-ratio:4/5}
-.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide img,.slide video{width:100%;height:100%;object-fit:cover;display:block}
+.slide{position:relative}.slide .mot{position:absolute;left:10px;top:10px;background:rgba(7,19,48,.8);color:#fff;font:700 11px/1 ui-monospace,monospace;letter-spacing:.08em;padding:6px 8px;border-radius:4px}
 .pontos{display:flex;gap:5px;justify-content:center;margin-top:8px}
 .pontos i{width:6px;height:6px;border-radius:50%;background:var(--linha)}
 .pontos i.on{background:var(--ink)}
@@ -222,7 +223,14 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
     const tr = el("div", "trilho"); box.appendChild(tr);
     p.midia.forEach((m, i) => {
       const s = el("div", "slide");
-      const im = document.createElement("img"); im.src = m.src; im.loading = "lazy"; im.alt = p.titulo + " · lâmina " + (i + 1); s.appendChild(im);
+      if (m.t === "v") {
+        const v = document.createElement("video"); v.src = m.src; v.poster = m.poster || ""; v.muted = true; v.loop = true;
+        v.autoplay = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "metadata";
+        v.setAttribute("aria-label", p.titulo + " · lâmina " + (i + 1) + " em motion"); s.appendChild(v);
+        s.appendChild(el("span", "mot", "MOTION"));
+      } else {
+        const im = document.createElement("img"); im.src = m.src; im.loading = "lazy"; im.alt = p.titulo + " · lâmina " + (i + 1); s.appendChild(im);
+      }
       tr.appendChild(s);
     });
     if (p.midia.length > 1) {
