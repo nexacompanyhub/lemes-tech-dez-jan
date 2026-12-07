@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>LEMES TECH · Dezembro e Janeiro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Calendário vertical por dia; cada post = arte (ou roteiro) à esquerda, legenda e aprovação à direita (empilha no celular). Paleta LEMES TECH: navy, ciano e magenta do glitch. */
+:root{
+  --ink:#071330; --navy:#0B1E45; --cy:#00A8E8; --cy-esc:#0077a8; --mg:#E81CE8;
+  --fundo:#EEF1F5; --papel:#ffffff; --tinta:#071330; --texto:#22314F; --suave:#5B6B88; --linha:#dbe1ea;
+  --ok:#1f5a33; --okbg:#e2f3e8; --aj:#a1213f; --ajbg:#fbe3ea;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --disp:"Barlow Condensed","Arial Narrow",sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--sans);font-size:15px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.wrap{max-width:1060px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.topo{background:radial-gradient(90% 120% at 85% 0%,#123a7a 0%,#0B1E45 45%,#071330 100%);color:#E6ECF5;position:relative;overflow:hidden}
+header.topo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--cy),var(--cy) 70%,var(--mg))}
+header.topo .wrap{padding-block:30px 54px;display:grid;gap:14px;position:relative;z-index:1}
+.logo{height:56px;width:auto}
+.eyebrow{font:700 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cy)}
+h1{font:800 clamp(40px,7vw,72px)/.95 var(--disp);text-transform:uppercase;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h1 em{font-style:normal;color:var(--cy);text-shadow:-3px 0 0 rgba(0,168,232,.0),3px 0 0 rgba(232,28,232,.55)}
+.intro{max-width:66ch;color:#B9C6DB;margin:0}
+.semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:6px}
+.sd{display:grid;gap:4px;align-content:start;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);border-radius:12px;padding:12px 14px;color:#B9C6DB;font-size:13.5px;min-width:0}
+.sd b{font:800 24px/1 var(--disp);color:#fff;text-transform:uppercase}
+.sd-d{font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--cy)}
+.sd.cap{border-color:var(--mg);background:rgba(232,28,232,.1)}
+.sd.cap .sd-d{color:#ff8cff}
+.resumo{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--linha)}
+.resumo .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:10px}
+.cont{display:flex;flex-wrap:wrap;gap:6px 14px;font-variant-numeric:tabular-nums;font-size:14px;color:var(--texto)}
+.cont b{font-weight:700;color:var(--ink)}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.chip{border:1px solid var(--linha);background:#fff;color:var(--texto);border-radius:999px;padding:5px 12px;font:600 13px var(--sans);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--cy);border-color:var(--ink)}
+.btn{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer}
+.btn.sec{background:transparent;color:var(--ink)}
+.nome{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font:600 14px var(--sans);color:#fff}
+.nome input{font:400 15px var(--sans);padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);color:#fff;min-width:0;width:280px;max-width:100%}
+.nome input::placeholder{color:#8FA3C4}
+.btn:focus-visible,.chip:focus-visible,.op:focus-visible,textarea:focus-visible,input:focus-visible,.grade a:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+main .wrap{padding-block:26px 80px;display:grid;gap:34px}
+.feed{background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px;display:grid;gap:12px}
+.feed h2,.dia>h2{font:800 30px/1 var(--disp);margin:0;color:var(--ink);text-transform:uppercase}
+.feed p{margin:0;color:var(--suave);font-size:14px;max-width:70ch}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:480px;width:100%;margin:4px auto 0;border-radius:6px;overflow:hidden}
+.grade a,.grade span{position:relative;aspect-ratio:3/4;background:var(--navy);display:block;overflow:hidden}
+.grade img{width:100%;height:100%;object-fit:cover;display:block}
+.grade .ph{display:grid;place-items:center;align-content:center;gap:4px;text-align:center;padding:8px;background:linear-gradient(160deg,#0B1E45,#071330);color:#fff;height:100%}
+.grade .ph b{font:800 22px/1 var(--disp);color:var(--cy)}
+.grade .ph em{font:600 10.5px/1.25 var(--sans);font-style:normal;color:#B9C6DB}
+.grade small{position:absolute;left:5px;bottom:5px;background:rgba(7,19,48,.8);color:#fff;font:600 10.5px var(--sans);padding:1px 6px;border-radius:999px}
+.dia{display:grid;gap:14px}
+.dia>h2{padding-bottom:8px;border-bottom:3px solid var(--cy)}
+.post{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px;box-shadow:0 1px 2px rgba(7,19,48,.04)}
+.post.st-aprovado{border-color:#86c79c;box-shadow:0 0 0 1px #86c79c}
+.post.st-ajustar{border-color:#e7a3b6;box-shadow:0 0 0 1px #e7a3b6}
+@media (max-width:720px){.post{grid-template-columns:minmax(0,1fr)}.arte{max-width:360px;width:100%;margin:0 auto}}
+.arte{position:relative}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;border-radius:10px;scrollbar-width:thin}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--navy);border-radius:10px;overflow:hidden;aspect-ratio:4/5}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.pontos{display:flex;gap:5px;justify-content:center;margin-top:8px}
+.pontos i{width:6px;height:6px;border-radius:50%;background:var(--linha)}
+.pontos i.on{background:var(--ink)}
+.nlam{position:absolute;top:8px;right:8px;background:rgba(7,19,48,.78);color:#fff;font-size:12px;padding:2px 8px;border-radius:999px}
+/* cartão de roteiro (vídeo ainda a captar) */
+.rot{background:linear-gradient(170deg,#0B1E45 0%,#071330 70%);color:#E6ECF5;border-radius:12px;padding:20px 20px 18px;display:grid;gap:12px;align-content:start;min-height:100%;position:relative;overflow:hidden}
+.rot::after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;border:14px dotted rgba(0,168,232,.14)}
+.rot .rh{display:flex;justify-content:space-between;gap:8px;font:700 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#8FA3C4}
+.rot .rh b{color:var(--cy)}
+.rot .lb{font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--cy);margin-bottom:-6px}
+.rot .lb.g{color:#ff8cff}
+.rot .gancho{font:800 25px/1.04 var(--disp);text-transform:uppercase;color:#fff;margin:0;text-wrap:balance}
+.rot p{margin:0;font-size:14px;line-height:1.5;color:#D6DEEB}
+.rot .ctar{color:#fff;font-weight:600}
+.rot .cap{margin-top:4px;justify-self:start;font:700 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--mg);color:#fff;padding:5px 10px;border-radius:6px}
+.info{display:grid;gap:10px;min-width:0;align-content:start}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.tag{border-radius:999px;padding:2px 10px;background:var(--ink);color:var(--cy)}
+.tag.Reels{background:var(--mg);color:#fff}
+.post h3{font:800 30px/1 var(--disp);text-transform:uppercase;margin:0;color:var(--tinta);text-wrap:balance}
+.sub{font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cy-esc);margin:-4px 0 0}
+.copy{white-space:pre-wrap;margin:0;color:var(--texto)}
+.hash{color:var(--cy-esc);font-size:13.5px;margin:0;overflow-wrap:anywhere}
+.obs{font-size:13px;background:#e9f6fd;border-left:3px solid var(--cy);padding:7px 11px;margin:0;color:#164a66;border-radius:0 8px 8px 0}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.copiar{font-size:13px;padding:6px 12px}
+.aprov{display:grid;gap:8px;border-top:1px dashed var(--linha);padding-top:12px}
+.aprov .lin{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.op{border:1px solid var(--linha);background:#f5f8fc;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer;color:var(--texto)}
+.op.ok[aria-pressed="true"]{background:var(--okbg);border-color:#3d9a5c;color:var(--ok)}
+.op.aj[aria-pressed="true"]{background:var(--ajbg);border-color:var(--aj);color:var(--aj)}
+textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:10px;padding:9px 11px;font:14px/1.45 var(--sans);background:#fff;color:var(--tinta);resize:vertical}
+.salvo{font-size:12px;color:var(--suave)}
+.rodape{background:var(--ink);color:#B9C6DB}
+.rodape .wrap{padding-block:30px;display:grid;gap:12px}
+.rodape h2{font:800 30px/1 var(--disp);text-transform:uppercase;color:#fff;margin:0}
+#txtResp{background:#0B1E45;color:#E6ECF5;border-color:#22396b;min-height:130px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;z-index:20}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topo"><div class="wrap">
+  <img class="logo" src="m/logo.png" alt="LEMES TECH">
+  <div class="eyebrow">Instagram @lemestech · aprovação de conteúdo</div>
+  <h1>Dezembro e janeiro, <em>post a post</em></h1>
+  <p class="intro">Aqui está tudo o que vai ao ar de 07/12 a 29/01: os <b>8 carrosséis prontos</b> para aprovar e os <b>16 roteiros de vídeo</b> que vamos gravar na terça, 08/12. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Fica salvo aqui no link e a NEXA vê na hora.</p>
+  <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
+  <div class="semana" aria-label="A semana do perfil">
+    <div class="sd"><span class="sd-d">segunda · sexta · 11h30</span><b>Reels</b><span>Vídeo com a equipe: dicas de TI sem tecniquês, segurança e bastidores.</span></div>
+    <div class="sd"><span class="sd-d">quarta · 11h30</span><b>Carrossel</b><span>Conteúdo para salvar e mandar para a equipe. Campanha “Deu bug?”.</span></div>
+    <div class="sd cap"><span class="sd-d">terça 08/12 · diária única</span><b>Captação dos 16 vídeos</b><span>Aprovando os roteiros antes, a gravação rende e ninguém é pego de surpresa.</span></div>
+  </div>
+</div></header>
+
+<div class="resumo"><div class="wrap">
+  <div class="cont" id="cont" aria-live="polite"></div>
+  <div class="filtros" role="group" aria-label="Filtrar posts">
+    <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+    <button class="chip" data-f="Reels">Roteiros</button>
+    <button class="chip" data-f="Carrossel">Carrosséis</button>
+    <button class="chip" data-f="pend">Pendentes</button>
+  </div>
+</div></div>
+
+<main><div class="wrap">
+  <section class="feed" aria-labelledby="tFeed">
+    <h2 id="tFeed">Como o feed fica</h2>
+    <p>O mais recente aparece no topo, como no Instagram. As capas dos vídeos entram depois da gravação. Toque num quadrado para ir até o post.</p>
+    <div class="grade" id="grade"></div>
+  </section>
+  <div id="lista" style="display:grid;gap:34px"><p>Carregando o calendário…</p></div>
+</div></main>
+
+<footer class="rodape"><div class="wrap">
+  <h2>Enviar as respostas</h2>
+  <p style="margin:0;max-width:62ch">Tudo o que você marca e escreve fica salvo neste link na hora, e a equipe da NEXA vê as mesmas respostas. Se quiser, copie o resumo abaixo.</p>
+  <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
+  <div class="acoes"><button class="btn sec" id="btnCopiarResp" style="color:var(--cy);border-color:var(--cy)">Copiar respostas</button></div>
+</div></footer>
+
+<script>
+(function(){
+  const LS = "lemestech-dezjan-aprov-v1";
+  let posts = [], estado = {}, filtro = "todos";
+  try { estado = JSON.parse(localStorage.getItem(LS) || "{}") || {}; } catch (e) { estado = {}; }
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  function toast(msg){ const t = el("div", "toast", msg); document.body.appendChild(t); setTimeout(() => t.remove(), 1800); }
+  async function copiar(txt, alvo){
+    try { await navigator.clipboard.writeText(txt); toast("Copiado"); }
+    catch (e) { if (alvo) { alvo.focus(); alvo.select && alvo.select(); } toast("Selecione e copie com Ctrl+C"); }
+  }
+  function salvarLocal(){ try { localStorage.setItem(LS, JSON.stringify(estado)); } catch (e) {} }
+  const SB = "https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes";
+  const SBK = "sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7";
+  const PAG = "lemestech-dez26-jan27";
+  const H = { apikey: SBK, "Content-Type": "application/json" };
+  const timers = {}; const quem = {};
+  function nomeCliente(){ try { return localStorage.getItem(LS + "-nome") || ""; } catch (e) { return ""; } }
+  function quando(iso){ try { const d = new Date(iso); return d.toLocaleDateString("pt-BR", {day:"2-digit", month:"2-digit"}) + " " + d.toLocaleTimeString("pt-BR", {hour:"2-digit", minute:"2-digit"}); } catch (e) { return ""; } }
+  function marcaSalvo(id, txt){ const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = txt; }
+  function agendaEnvio(id){
+    clearTimeout(timers[id]); marcaSalvo(id, "Salvando…");
+    timers[id] = setTimeout(async () => {
+      const st = estado[id] || {};
+      try {
+        const r = await fetch(SB + "?on_conflict=pagina,post_id", { method: "POST", headers: { ...H, Prefer: "resolution=merge-duplicates,return=representation" },
+          body: JSON.stringify({ pagina: PAG, post_id: id, status: st.status || "", nota: st.nota || "", nome: nomeCliente() }) });
+        if (!r.ok) throw new Error(r.status);
+        const j = await r.json(); if (j[0]) quem[id] = j[0];
+        delete timers[id];
+        marcaSalvo(id, "Salvo ✓ " + (quem[id] ? quando(quem[id].atualizado) : ""));
+      } catch (e) { marcaSalvo(id, "Não salvou: verifique a internet e toque de novo"); }
+    }, 800);
+  }
+  let digitando = false;
+  async function carregaServidor(){
+    try {
+      const r = await fetch(SB + "?pagina=eq." + PAG + "&select=post_id,status,nota,nome,atualizado", { headers: H, cache: "no-store" });
+      if (!r.ok) return;
+      const rows = await r.json(); let mudou = false;
+      rows.forEach(v => {
+        quem[v.post_id] = v;
+        if (timers[v.post_id]) return;
+        if (v.status !== (estado[v.post_id]?.status || "") || (v.nota || "") !== (estado[v.post_id]?.nota || "")) { estado[v.post_id] = { status: v.status || "", nota: v.nota || "" }; mudou = true; }
+      });
+      if (mudou) { salvarLocal(); if (posts.length && !digitando) render(); else atualizaResumo(); }
+      else if (posts.length) rows.forEach(v => { if (!timers[v.post_id]) marcaSalvo(v.post_id, rotulo(v)); });
+    } catch (e) {}
+  }
+  function rotulo(v){ return v && (v.status || v.nota) ? "Salvo" + (v.nome ? " por " + v.nome : "") + " · " + quando(v.atualizado) : ""; }
+  function salvar(id){ salvarLocal(); atualizaResumo(); agendaEnvio(id); }
+
+  function roteiroEl(p){
+    const r = p.roteiro, box = el("div", "arte");
+    const c = el("div", "rot");
+    const rh = el("div", "rh"); const b = el("b", "", "Roteiro · " + p.id); rh.append(b, el("span", "", p.dia.split(",")[1].trim())); c.appendChild(rh);
+    c.appendChild(el("div", "lb g", "Gancho · 0 a 2 s"));
+    c.appendChild(el("p", "gancho", r.gancho));
+    c.appendChild(el("div", "lb", "O que gravar"));
+    c.appendChild(el("p", "", r.texto));
+    c.appendChild(el("div", "lb", "Chamada final"));
+    c.appendChild(el("p", "ctar", r.cta));
+    c.appendChild(el("span", "cap", "Captação · ter 08/12"));
+    box.appendChild(c); return box;
+  }
+  function midiaEl(p){
+    if (!p.midia.length) return roteiroEl(p);
+    const box = el("div", "arte");
+    const tr = el("div", "trilho"); box.appendChild(tr);
+    p.midia.forEach((m, i) => {
+      const s = el("div", "slide");
+      const im = document.createElement("img"); im.src = m.src; im.loading = "lazy"; im.alt = p.titulo + " · lâmina " + (i + 1); s.appendChild(im);
+      tr.appendChild(s);
+    });
+    if (p.midia.length > 1) {
+      const n = el("span", "nlam", "1/" + p.midia.length); box.appendChild(n);
+      const pts = el("div", "pontos"); p.midia.forEach((_, i) => pts.appendChild(el("i", i ? "" : "on"))); box.appendChild(pts);
+      tr.addEventListener("scroll", () => {
+        const i = Math.round(tr.scrollLeft / tr.clientWidth);
+        n.textContent = (i + 1) + "/" + p.midia.length;
+        [...pts.children].forEach((d, k) => d.className = k === i ? "on" : "");
+      }, { passive: true });
+    }
+    return box;
+  }
+
+  function postEl(p){
+    const st = estado[p.id] || {};
+    const card = el("article", "post" + (st.status ? " st-" + st.status : "")); card.id = "p-" + p.id; card.dataset.tipo = p.tipo;
+    card.appendChild(midiaEl(p));
+    const info = el("div", "info");
+    const meta = el("div", "meta");
+    meta.appendChild(el("span", "tag " + p.tipo, p.tipo === "Reels" ? "Reels · roteiro" : p.tipo));
+    meta.appendChild(el("span", "", p.id + (p.hora ? " · " + p.hora : "")));
+    info.appendChild(meta);
+    info.appendChild(el("h3", "", p.titulo));
+    if (p.roteiro && p.roteiro.pilar) info.appendChild(el("p", "sub", p.roteiro.pilar));
+    info.appendChild(el("p", "copy", p.copy));
+    if (p.hashtags) info.appendChild(el("p", "hash", p.hashtags));
+    if (p.obs) info.appendChild(el("p", "obs", p.obs));
+    const ac = el("div", "acoes");
+    const bc = el("button", "btn sec copiar", "Copiar legenda + hashtags");
+    bc.addEventListener("click", () => copiar(p.copy + "\n\n" + p.hashtags));
+    ac.appendChild(bc); info.appendChild(ac);
+
+    const ap = el("div", "aprov");
+    const lin = el("div", "lin");
+    const bOk = el("button", "op ok", p.tipo === "Reels" ? "✓ Roteiro aprovado" : "✓ Aprovado"), bAj = el("button", "op aj", "Ajustar");
+    const ta = document.createElement("textarea"); ta.id = "nota-" + p.id; ta.placeholder = p.tipo === "Reels" ? "O que você quer mudar neste roteiro ou na legenda?" : "O que você quer mudar neste carrossel? Diga a lâmina, se puder.";
+    ta.value = st.nota || ""; ta.hidden = st.status !== "ajustar"; ta.setAttribute("aria-label", "Ajuste para " + p.titulo);
+    ta.addEventListener("focus", () => digitando = true); ta.addEventListener("blur", () => digitando = false);
+    const sv = el("span", "salvo", rotulo(quem[p.id])); sv.id = "sv-" + p.id;
+    function pinta(){
+      const s = estado[p.id]?.status || "";
+      bOk.setAttribute("aria-pressed", s === "aprovado"); bAj.setAttribute("aria-pressed", s === "ajustar");
+      card.className = "post" + (s ? " st-" + s : ""); ta.hidden = s !== "ajustar";
+    }
+    function marca(s){
+      const atual = estado[p.id]?.status;
+      estado[p.id] = { ...(estado[p.id] || {}), status: atual === s ? "" : s };
+      pinta(); salvar(p.id);
+      if (estado[p.id].status === "ajustar") ta.focus();
+      if (filtro === "pend") setTimeout(render, 600);
+    }
+    bOk.addEventListener("click", () => marca("aprovado"));
+    bAj.addEventListener("click", () => marca("ajustar"));
+    let tm; ta.addEventListener("input", () => { estado[p.id] = { ...(estado[p.id] || {}), nota: ta.value }; clearTimeout(tm); tm = setTimeout(() => salvar(p.id), 700); });
+    lin.append(bOk, bAj, sv); ap.append(lin, ta); info.appendChild(ap);
+    pinta();
+    card.appendChild(info);
+    return card;
+  }
+
+  function visivel(p){
+    const s = estado[p.id]?.status || "";
+    if (filtro === "todos") return true;
+    if (filtro === "pend") return !s;
+    return p.tipo === filtro;
+  }
+  function render(){
+    const lista = $("#lista"); lista.textContent = "";
+    const dias = {};
+    posts.filter(visivel).forEach(p => (dias[p.data] = dias[p.data] || []).push(p));
+    const chaves = Object.keys(dias).sort();
+    if (!chaves.length) lista.appendChild(el("p", "", filtro === "pend" ? "Tudo respondido. Agora é só copiar as respostas no fim da página." : "Nenhum post neste filtro."));
+    chaves.forEach(k => {
+      const sec = el("section", "dia"); sec.appendChild(el("h2", "", dias[k][0].dia));
+      dias[k].forEach(p => sec.appendChild(postEl(p))); lista.appendChild(sec);
+    });
+    atualizaResumo();
+  }
+  function atualizaResumo(){
+    let ok = 0, aj = 0;
+    posts.forEach(p => { const s = estado[p.id]?.status; if (s === "aprovado") ok++; else if (s === "ajustar") aj++; });
+    const c = $("#cont"); c.textContent = "";
+    [["Posts", posts.length], ["Aprovados", ok], ["Ajustar", aj], ["Pendentes", posts.length - ok - aj]].forEach(([l, n]) => {
+      const s = el("span"); s.append(el("b", "", String(n)), document.createTextNode(" " + l.toLowerCase())); c.appendChild(s);
+    });
+    const linhas = ["LEMES TECH · aprovação de dezembro e janeiro", ""];
+    const aprov = posts.filter(p => estado[p.id]?.status === "aprovado").map(p => p.id);
+    linhas.push("APROVADOS (" + aprov.length + "): " + (aprov.join(", ") || "nenhum"), "");
+    const ajs = posts.filter(p => estado[p.id]?.status === "ajustar");
+    linhas.push("AJUSTES (" + ajs.length + "):");
+    ajs.forEach(p => linhas.push("• " + p.id + " " + p.titulo + " (" + p.dia + "): " + ((estado[p.id].nota || "").trim() || "sem detalhe")));
+    const pend = posts.filter(p => !estado[p.id]?.status).map(p => p.id);
+    if (pend.length) linhas.push("", "SEM RESPOSTA (" + pend.length + "): " + pend.join(", "));
+    $("#txtResp").value = linhas.join("\n");
+  }
+  document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+    filtro = b.dataset.f; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
+  }));
+  $("#btnCopiarResp").addEventListener("click", () => copiar($("#txtResp").value, $("#txtResp")));
+  const inNome = $("#nomeCliente");
+  inNome.value = nomeCliente(); inNome.addEventListener("input", () => { try { localStorage.setItem(LS + "-nome", inNome.value.trim()); } catch (e) {} });
+
+  function grade(){
+    const g = $("#grade"); g.textContent = "";
+    const f = posts.slice().reverse();
+    const falta = (3 - f.length % 3) % 3;
+    for (let i = 0; i < falta; i++) g.appendChild(el("span", "", ""));
+    f.forEach(p => {
+      const a = el("a"); a.href = "#p-" + p.id; a.setAttribute("aria-label", p.titulo + ", " + p.dia);
+      if (p.feed) { const im = document.createElement("img"); im.src = p.feed; im.loading = "lazy"; im.alt = ""; a.appendChild(im); }
+      else { const d = el("div", "ph"); d.append(el("b", "", "Reels " + p.id), el("em", "", p.titulo)); a.appendChild(d); }
+      a.appendChild(el("small", "", p.data.slice(8) + "/" + p.data.slice(5, 7)));
+      a.addEventListener("click", () => { if (filtro !== "todos") { filtro = "todos"; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === "todos")); render(); } });
+      g.appendChild(a);
+    });
+  }
+  fetch("posts.json", { cache: "no-store" }).then(r => r.json()).then(j => { posts = j; grade(); render(); })
+    .catch(() => { $("#lista").textContent = "Não foi possível carregar o calendário. Recarregue a página."; });
+  carregaServidor(); setInterval(carregaServidor, 10000);
+})();
+</script>
+</body>
+</html>
