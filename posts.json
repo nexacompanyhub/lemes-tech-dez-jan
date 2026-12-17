@@ -91,18 +91,24 @@
   "dia": "sexta, 11/12",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "O mesmo bug todo mês não é normal",
+  "titulo": "Internet lenta? Antes de trocar de operadora, assista",
   "roteiro": {
    "gancho": "“Se o mesmo problema de TI volta todo mês, ele nunca foi resolvido.”",
    "texto": "Sócio na frente de uma estação. Exemplos rápidos: impressora que some, Wi-Fi que cai, sistema que trava. Remendo resolve hoje; diagnóstico resolve de vez.",
    "cta": "Deu bug de novo? Chama a Lemes Tech no WhatsApp.",
    "pilar": "Tecnologia na rotina"
   },
-  "midia": [],
-  "copy": "Reiniciar não é solução, é adiamento. Se o mesmo problema de TI volta todo mês, ele nunca foi resolvido de verdade. A Lemes Tech encontra a causa e resolve na origem.\n\nDeu bug? Conte com a Lemes Tech. Chama no WhatsApp do perfil.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V1_reel.mp4",
+    "poster": "m/V1_capa.jpg"
+   }
+  ],
+  "copy": "Internet lenta na empresa nem sempre é culpa da operadora. 📶\n\nCabo danificado, roteador antigo, equipamento de rede inadequado ou alguém consumindo toda a banda: muitas vezes o problema está dentro de casa.\n\nTeste simples: compare a velocidade no cabo de rede e no Wi-Fi. A diferença já mostra onde procurar.\n\nAntes de pagar por um plano mais caro, peça uma análise técnica da sua rede com a LEMES TECH. Chama no direct!",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V1_capa.jpg"
  },
  {
   "id": "V2",
@@ -110,18 +116,24 @@
   "dia": "segunda, 14/12",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "O golpe do boleto que chega no financeiro",
+  "titulo": "Seu ex-funcionário ainda entra no e-mail da empresa?",
   "roteiro": {
    "gancho": "“Esse boleto chegou no e-mail do seu financeiro. E ele é falso.”",
    "texto": "Tela simulando e-mail de fornecedor. 3 sinais: remetente parecido, urgência (“vence hoje”), dados bancários trocados. Regra: confirmar por telefone antes de pagar.",
    "cta": "Salva e manda para quem paga as contas na sua empresa.",
    "pilar": "Segurança digital"
   },
-  "midia": [],
-  "copy": "Fim de ano é temporada de golpe em empresa. Boleto com dados trocados, e-mail de “nota fiscal”, pedido urgente de pagamento.\n\nConfira o remetente, desconfie de urgência e confirme por telefone antes de pagar. Proteção de e-mail é com a Lemes Tech.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V2_reel.mp4",
+    "poster": "m/V2_capa.jpg"
+   }
+  ],
+  "copy": "Seu ex-funcionário ainda consegue entrar no e-mail da sua empresa? 🔐\n\nNo desligamento, alguns cuidados precisam ser imediatos:\n✅ Bloquear o acesso ao e-mail corporativo\n✅ Alterar as senhas compartilhadas\n✅ Tirar todo tipo de acesso que ele tinha\n\nMuitas empresas só descobrem meses depois. Desligamento também é segurança digital.\n\nSalve este vídeo para usar como checklist no próximo desligamento.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V2_capa.jpg"
  },
  {
   "id": "V3",
@@ -129,18 +141,24 @@
   "dia": "quarta, 16/12",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "Computador novo e lento? O problema não é ele",
+  "titulo": "Servidor próprio ou nuvem: qual compensa?",
   "roteiro": {
    "gancho": "“Sua empresa comprou computador novo e ele continua lento?”",
    "texto": "Mito x verdade: lentidão vem de HD em vez de SSD, programas que abrem sozinhos, rede ruim ou sistema mal configurado. Trocar máquina sem diagnóstico é gastar duas vezes.",
    "cta": "Antes de comprar, pede um diagnóstico para a Lemes Tech.",
    "pilar": "Mitos e verdades"
   },
-  "midia": [],
-  "copy": "Computador novo também pode ser lento. HD no lugar de SSD, programas abrindo sozinhos, rede ruim ou sistema mal configurado.\n\nAntes de investir em equipamento, descubra onde está o gargalo. Diagnóstico com a Lemes Tech.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V3_reel.mp4",
+    "poster": "m/V3_capa.jpg"
+   }
+  ],
+  "copy": "Servidor próprio ou nuvem? A resposta depende do seu negócio. ☁️🖥️\n\nNo servidor físico, com firewall, antivírus, regras de bloqueio e VPN, você roda suas aplicações com segurança e sem mensalidade.\n\nMas se a ideia é escalar e atender muita gente, a nuvem confiável entrega uma redundância difícil de montar dentro da empresa.\n\nNão sabe qual é o seu caso? A LEMES TECH analisa e indica a melhor solução.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V3_capa.jpg"
  },
  {
   "id": "V4",
@@ -148,18 +166,24 @@
   "dia": "sexta, 18/12",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "Faça isso na TI antes do recesso",
+  "titulo": "4 coisas para fazer na TI antes do recesso",
   "roteiro": {
    "gancho": "“Vai fechar a empresa no fim de ano? Faça isso na TI antes.”",
    "texto": "4 itens na tela: backup completo e testado; atualizações aplicadas; equipamentos protegidos de raio e queda de energia; acesso remoto seguro para quem trabalha no recesso.",
    "cta": "Quer que a gente faça esse checklist na sua empresa? Chama no direct.",
    "pilar": "Tecnologia na rotina"
   },
-  "midia": [],
-  "copy": "Recesso sem bug começa antes de apagar a luz.\n\nBackup testado, atualizações aplicadas, equipamentos protegidos contra raio e queda de energia, acesso remoto seguro.\n\nA Lemes Tech deixa a TI da sua empresa pronta para o fim de ano. Chama no direct.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V4_reel.mp4",
+    "poster": "m/V4_capa.jpg"
+   }
+  ],
+  "copy": "Vai fechar a empresa no fim do ano? Faça isso na TI antes do recesso: 🎄\n\n1️⃣ Backup completo, testando se os arquivos voltam\n2️⃣ Sistemas e equipamentos com as atualizações em dia\n3️⃣ Equipamentos protegidos contra surtos elétricos e quedas de energia\n4️⃣ Acesso remoto seguro para quem trabalha no recesso\n\nSão cuidados que evitam muita dor de cabeça na volta. Quer um checklist na sua empresa? Chama a LEMES TECH no direct.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V4_capa.jpg"
  },
  {
   "id": "V5",
@@ -174,11 +198,17 @@
    "cta": "Deu bug? Conte com a Lemes Tech. Peça sua proposta.",
    "pilar": "Oferta · Gestão de TI"
   },
-  "midia": [],
-  "copy": "Quando dá problema no computador, quem você chama? O sobrinho, o funcionário que “entende” ou um técnico avulso?\n\nSua empresa não precisa de um departamento de TI. Precisa de uma parceira. Gestão de TI mensal com a Lemes Tech: suporte, manutenção preventiva, redes e servidores.\n\nDeu bug? Conte com a Lemes Tech.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V5_reel.mp4",
+    "poster": "m/V5_capa.jpg"
+   }
+  ],
+  "copy": "Quando dá problema no computador da empresa, quem você chama? 🤔\n\nO sobrinho que entende de informática? O funcionário que \"sabe mexer\"? O técnico que só aparece quando quebra?\n\nA TI da sua empresa não precisa só apagar incêndio. Com a gestão mensal de TI você tem suporte especializado, manutenção preventiva e acompanhamento da rede, dos computadores e dos servidores.\n\nDeu bug? Conte com a LEMES TECH.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V5_capa.jpg"
  },
  {
   "id": "C3",
@@ -225,18 +255,24 @@
   "dia": "sexta, 25/12",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "2026 da Lemes Tech em 30 segundos",
+  "titulo": "Esse foi o nosso 2026 · Feliz Natal",
   "roteiro": {
    "gancho": "“Esse foi o nosso 2026: resolvendo bug de empresa.”",
    "texto": "Montagem com B-roll real do ano: racks, cabos, atendimentos, sócios em campo. Texto na tela com números do ano (chamados, clientes), só se o cliente confirmar. Fecha com Feliz Natal.",
    "cta": "Obrigado por confiar a sua TI na gente.",
    "pilar": "Bastidores"
   },
-  "midia": [],
-  "copy": "Feliz Natal!\n\nEsse foi o nosso 2026: resolvendo bug de empresa. Obrigado a cada empresa que confiou a sua tecnologia à Lemes Tech.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V6_reel.mp4",
+    "poster": "m/V6_capa.jpg"
+   }
+  ],
+  "copy": "Esse foi o nosso 2026: resolvendo problemas, conectando empresas e fazendo a tecnologia funcionar. 💙\n\nForam muitos atendimentos, desafios e projetos, e principalmente muitas empresas que confiaram no nosso trabalho.\n\nPor trás de cada atendimento existe uma equipe comprometida em fazer nossos clientes trabalharem com segurança e qualidade.\n\nObrigado a clientes, parceiros e amigos que fizeram parte da nossa história. A equipe LEMES TECH deseja a você e à sua família um feliz Natal e um próspero Ano Novo! 🎄",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V6_capa.jpg"
  },
  {
   "id": "V7",
@@ -244,18 +280,24 @@
   "dia": "segunda, 28/12",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "Backup não é copiar uma pasta",
+  "titulo": "Backup no pendrive não é estratégia",
   "roteiro": {
    "gancho": "“Se o backup da sua empresa é um pendrive na gaveta, você não tem backup.”",
    "texto": "Regra simples: cópia automática, fora da empresa (nuvem) e testada. Pergunta que fica: quando foi a última vez que vocês restauraram um arquivo?",
    "cta": "Comenta BACKUP que a gente explica como funciona.",
    "pilar": "Mitos e verdades"
   },
-  "midia": [],
-  "copy": "Se o backup da sua empresa é um pendrive na gaveta, você não tem backup.\n\nBackup de verdade é automático, fica fora da empresa e é testado. A Lemes Tech cuida disso para você.\n\nComenta BACKUP que a gente explica como funciona.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V7_reel.mp4",
+    "poster": "m/V7_capa.jpg"
+   }
+  ],
+  "copy": "Se o único backup da sua empresa está num pendrive no fundo da gaveta, você não tem uma estratégia de backup. 💾\n\nBackup confiável precisa de:\n✅ Cópias feitas com frequência\n✅ Mais de um local de armazenamento\n✅ Pelo menos uma cópia fora da empresa, como na nuvem\n\nE a etapa que muita gente esquece: testar a recuperação. Quando foi a última vez que a sua empresa tentou recuperar um arquivo do backup?\n\nPrecisa de um backup seguro? Conte com a LEMES TECH.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V7_capa.jpg"
  },
  {
   "id": "C4",
@@ -309,11 +351,17 @@
    "cta": "Agende um diagnóstico de TI com a Lemes Tech.",
    "pilar": "Oferta · Gestão de TI"
   },
-  "midia": [],
-  "copy": "Feliz Ano Novo! 2027 sem bug começa com 3 decisões:\n1. Quais máquinas não aguentam mais um ano.\n2. Backup e segurança em dia.\n3. Quem cuida da sua TI: alguém que só aparece quando quebra ou uma gestão contínua?\n\nAgende seu diagnóstico de TI com a Lemes Tech.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V8_reel.mp4",
+    "poster": "m/V8_capa.jpg"
+   }
+  ],
+  "copy": "Feliz Ano Novo! 🥂 Antes de planejar as metas de 2027, olhe para a sua TI.\n\n1️⃣ Quais computadores e equipamentos precisam ser trocados ou atualizados\n2️⃣ Se o backup e a segurança digital estão realmente em dia\n3️⃣ Quem vai cuidar da sua tecnologia durante o ano\n\nA tecnologia precisa acompanhar o crescimento do seu negócio, não limitar.\n\nComece 2027 com segurança e planejamento: agende seu diagnóstico de TI com a LEMES TECH.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V8_capa.jpg"
  },
  {
   "id": "V9",
@@ -328,11 +376,17 @@
    "cta": "Deu bug na volta? Chama a Lemes Tech no WhatsApp.",
    "pilar": "Tecnologia na rotina"
   },
-  "midia": [],
-  "copy": "Primeiro dia útil do ano e o sistema não abre? Atualizações acumuladas, senhas expiradas, servidor que não voltou depois de uma queda de energia.\n\nA empresa voltou, a TI travou? A Lemes Tech resolve. Chama no WhatsApp.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V9_reel.mp4",
+    "poster": "m/V9_capa.jpg"
+   }
+  ],
+  "copy": "Primeiro dia útil do ano e o sistema da empresa não abre? 😩\n\nAtualizações acumuladas, senhas expiradas, servidor que não voltou depois de uma queda de energia… Os motivos são vários.\n\nGrande parte desses problemas se evita com manutenção preventiva e uma TI especializada acompanhando de perto. Ninguém quer começar o ano perdendo tempo e produtividade.\n\nDeu bug? Chama a LEMES TECH no WhatsApp.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V9_capa.jpg"
  },
  {
   "id": "C5",
@@ -383,18 +437,24 @@
   "dia": "sexta, 08/01",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "O que é servidor (sem tecniquês)",
+  "titulo": "Servidor não é coisa só de empresa grande",
   "roteiro": {
    "gancho": "“Servidor não é coisa só de empresa grande.”",
    "texto": "Analogia: o servidor é o arquivo central da empresa, com chave e cópia de segurança. Quando faz sentido ter um e quando a nuvem resolve.",
    "cta": "Não sabe se precisa? Pergunta para a Lemes Tech.",
    "pilar": "Tecnologia sem tecniquês"
   },
-  "midia": [],
-  "copy": "Servidor não é coisa só de empresa grande. Ele é o “arquivo central” da sua empresa: organiza, protege e centraliza as informações.\n\nNão sabe se precisa de um? A Lemes Tech te ajuda a escolher o certo.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V10_reel.mp4",
+    "poster": "m/V10_capa.jpg"
+   }
+  ],
+  "copy": "Servidor não é coisa só de empresa grande. 🖥️\n\nImagine uma central com as informações da sua empresa: arquivos, sistemas, programas e o controle de quem pode acessar cada coisa.\n\nEm vez de arquivos espalhados em cada computador, tudo fica organizado em um só lugar. A equipe trabalha melhor e as informações ficam mais seguras.\n\nE existe solução para todo tamanho de empresa. Não sabe se precisa de um servidor? Converse com a LEMES TECH.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V10_capa.jpg"
  },
  {
   "id": "V11",
@@ -409,11 +469,17 @@
    "cta": "Salva e manda para a sua equipe.",
    "pilar": "Segurança digital"
   },
-  "midia": [],
-  "copy": "Uma senha repetida é uma porta aberta. Se vazar em um lugar, abre todos os outros.\n\nGerenciador de senhas + verificação em duas etapas. Segurança simples com a Lemes Tech. Salva e manda para a sua equipe.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V11_reel.mp4",
+    "poster": "m/V11_capa.jpg"
+   }
+  ],
+  "copy": "Se a senha do e-mail da empresa é a mesma do seu Instagram, temos um problema. 🔑\n\nUsar a mesma senha em várias plataformas é um dos erros mais comuns: se uma vaza, as outras contas ficam expostas.\n\nDuas soluções simples:\n✅ Um gerenciador de senhas, com senhas diferentes e seguras para cada acesso\n✅ Verificação em duas etapas sempre que possível\n\nPequenas mudanças, grande diferença. Salve e compartilhe com a sua equipe.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V11_capa.jpg"
  },
  {
   "id": "C6",
@@ -471,11 +537,17 @@
    "cta": "Quer Wi-Fi estável na empresa toda? Chama no direct.",
    "pilar": "Tecnologia na rotina"
   },
-  "midia": [],
-  "copy": "Wi-Fi corporativo não é roteador de casa. Cobertura em todas as salas, estabilidade e rede de visitantes separada da rede interna.\n\nQuer Wi-Fi estável na empresa toda? Projeto de rede com a Lemes Tech. Chama no direct.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V12_reel.mp4",
+    "poster": "m/V12_capa.jpg"
+   }
+  ],
+  "copy": "O Wi-Fi da sua empresa é perfeito na recepção e péssimo nas outras salas? 📶\n\nNem sempre o problema é a velocidade da internet. Pode ser a estrutura da rede: roteador doméstico, equipamento mal posicionado, paredes e interferência.\n\nRede corporativa se planeja pelo tamanho do ambiente e pela quantidade de pessoas e equipamentos. E a rede dos visitantes deve ser separada da rede interna.\n\nQuer Wi-Fi de qualidade na empresa toda? Chama a LEMES TECH no direct.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V12_capa.jpg"
  },
  {
   "id": "V13",
@@ -483,18 +555,24 @@
   "dia": "segunda, 18/01",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "Antes e depois de um rack de cliente",
+  "titulo": "O rack que ninguém tinha coragem de abrir",
   "roteiro": {
    "gancho": "“Esse é o rack que ninguém tinha coragem de abrir.”",
    "texto": "Antes: cabos emaranhados. Timelapse da organização com textos curtos (“identificação”, “organização”, “teste”). Depois: rack limpo. Fala final: organizado = problema resolvido mais rápido.",
    "cta": "Seu rack está assim? Chama a Lemes Tech.",
    "pilar": "Bastidores"
   },
-  "midia": [],
-  "copy": "Esse é o rack que ninguém tinha coragem de abrir.\n\nOrganização também é segurança: rack organizado = manutenção rápida e menos parada. Bastidores da Lemes Tech. Seu rack está assim? Chama a gente.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V13_reel.mp4",
+    "poster": "m/V13_capa.jpg"
+   }
+  ],
+  "copy": "Esse é aquele rack que ninguém tem coragem de abrir. 😅\n\nO problema vai muito além da aparência: rack bagunçado dificulta identificar cabos, favorece mau contato e conflitos e aumenta o tempo para resolver qualquer falha. Enquanto isso, a empresa fica parada.\n\nPor isso fazemos organização, identificação e testes para deixar a estrutura eficiente.\n\nNa tecnologia, organização também é eficiência. O rack da sua empresa precisa de atenção? Chame a LEMES TECH.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V13_capa.jpg"
  },
  {
   "id": "C7",
@@ -548,11 +626,17 @@
    "cta": "Quer saber quantas camadas sua empresa tem? Chama no direct.",
    "pilar": "Mitos e verdades"
   },
-  "midia": [],
-  "copy": "Antivírus sozinho não segura ataque. Segurança é feita em camadas: atualizações, backup, firewall, senhas fortes e equipe treinada.\n\nA Lemes Tech monta a proteção completa da sua empresa. Chama no direct.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V14_reel.mp4",
+    "poster": "m/V14_capa.jpg"
+   }
+  ],
+  "copy": "Instalou um antivírus e acha que a empresa está protegida? Não é bem assim. 🛡️\n\nAntivírus é só uma camada. A empresa também precisa de:\n✅ Sistemas atualizados\n✅ Backups confiáveis\n✅ Firewall adequado\n✅ Controle de acessos e senhas\n✅ Treinamento da equipe\n\nHoje, com IA, é fácil imitar a voz do seu chefe e pedir uma senha por um número novo.\n\nQuer proteção em todas as camadas? Conte com a LEMES TECH.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V14_capa.jpg"
  },
  {
   "id": "V15",
@@ -570,7 +654,7 @@
   "midia": [],
   "copy": "Sua TI só recebe atenção quando para de funcionar?\n\nEsperar quebrar custa caro. Com a Gestão de TI mensal da Lemes Tech, sua empresa trabalha com prevenção e monitoramento, não com susto.\n\nPeça sua proposta.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
+  "obs": "Este roteiro não foi gravado na captação de 08/12. Ele entra na próxima gravação ou trocamos por outro tema.",
   "feed": null
  },
  {
@@ -614,17 +698,23 @@
   "dia": "sexta, 29/01",
   "hora": "11:30",
   "tipo": "Reels",
-  "titulo": "LGPD na prática: onde estão os dados dos seus clientes?",
+  "titulo": "LGPD na prática: 3 cuidados para os dados da empresa",
   "roteiro": {
    "gancho": "“Se o notebook da empresa for roubado hoje, os dados dos clientes vão junto?”",
    "texto": "Gancho do Dia da Proteção de Dados (28/01). 3 cuidados: acesso por usuário, disco protegido por senha/criptografia e backup. LGPD começa na TI.",
    "cta": "Fale com a Lemes Tech e proteja os dados da sua empresa.",
    "pilar": "Segurança digital"
   },
-  "midia": [],
-  "copy": "Se o notebook da empresa for roubado hoje, os dados dos seus clientes vão junto?\n\nLGPD não é só papel: começa na TI. Controle de acesso por usuário, criptografia e backup. Proteção de dados com a Lemes Tech.",
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/V16_reel.mp4",
+    "poster": "m/V16_capa.jpg"
+   }
+  ],
+  "copy": "Se o notebook da empresa for roubado hoje, os dados dos seus clientes vão juntos? 💻\n\nNo Dia Internacional da Proteção de Dados (28/01), três cuidados fundamentais:\n1️⃣ Cada funcionário com o próprio acesso e permissões da sua função\n2️⃣ Computadores com criptografia e bloqueio de acesso quando alguém sai\n3️⃣ Backups seguros e testados\n\nLGPD não é só documento e termo: passa pela estrutura de TI.\n\nConte com a LEMES TECH para proteger as informações do seu negócio.",
   "hashtags": "#LemesTech #DeuBug #GestaoDeTI #SuporteDeTI #TecnologiaParaEmpresas #TI",
-  "obs": "Roteiro para a captação de ter 08/12. O vídeo editado entra aqui depois da gravação para a aprovação final.",
-  "feed": null
+  "obs": "Vídeo editado. Dê o play com som. Se algo precisar mudar, toque em Ajustar e diga o segundo do vídeo.",
+  "feed": "m/V16_capa.jpg"
  }
 ]
